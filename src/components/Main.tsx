@@ -7,7 +7,7 @@ const Main = () => {
       <section className="flex flex-col items-center gap-4">
         <Image src="/me.webp" height={200} width={200} alt="Me" />
         <h1 className="font-poppins text-center text-5xl font-bold">
-          {" Ibrahim Memon!"}
+          {" jakfils!"}
         </h1>
         <h3>{"I do code & play "}</h3>
         <p className="mx-5 text-center text-xs/6 md:mx-30">
