@@ -15,9 +15,14 @@ const Main = () => {
             "Passionate Software Engineer with a focus on React Native development, dedicated to crafting elegant and user-friendly mobile applications."
           }
         </p>
-        <Button className="button-primary-3">Contact Me</Button>
+        <a href="#contact" className="button-primary-3">
+          Contact Me
+        </a>
       </section>
-      <section className="flex flex-col items-center gap-4">
+      <section
+        id="about"
+        className="flex scroll-mt-24 flex-col items-center gap-4"
+      >
         <h2 className="font-poppins text-5xl">ABOUT ME</h2>
         <h3 className="text-gradient text-center">EXPLORE NOW</h3>
         <p className="mx-5 text-center text-xs/6 md:mx-30">

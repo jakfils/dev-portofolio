@@ -26,12 +26,20 @@ const HamburgerMenu = () => {
       >
         <ul className="flex flex-col gap-3 p-4 text-[var(--color-white)]">
           <li>
-            <Link href="#" className="cursor-pointer">
+            <Link
+              href="#about"
+              onClick={() => setIsOpen(false)}
+              className="cursor-pointer"
+            >
               About me
             </Link>
           </li>
           <li>
-            <Link href="#" className="cursor-pointer">
+            <Link
+              href="#contact"
+              onClick={() => setIsOpen(false)}
+              className="cursor-pointer"
+            >
               Contact
             </Link>
           </li>
